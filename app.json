@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "H&F Hotel",
+    "slug": "hot-desk-booking",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0030A8"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.harbourfinch.hotel"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0030A8"
+      },
+      "package": "com.harbourfinch.hotel"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-asset"
+    ],
+    "scheme": "hfhotel",
+    "experiments": {
+      "typedRoutes": true,
+      "baseUrl": "/hotel-booking-demo"
+    },
+    "web": {
+      "output": "single",
+      "bundler": "metro",
+      "favicon": "./assets/icon.png"
+    }
+  }
+}
